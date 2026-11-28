@@ -1,0 +1,74 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: 'Segoe UI', Arial, sans-serif; background:#fff8f0; color:#111; line-height:1.5; }
+
+/* NAV */
+nav { display:flex; justify-content:space-between; align-items:center; padding:15px 20px; background:#1a0f0a; color:#fff; position:sticky; top:0; z-index:10; }
+.logo { font-weight:900; font-size:22px; letter-spacing:1px; }
+.logo span { color:#ff6b00; font-size:11px; display:block; letter-spacing:3px; }
+.nav-links a { color:#ddd; text-decoration:none; margin:0 10px; font-size:14px; }
+.nav-btn, .btn-green { background:#25D366; color:#fff; padding:10px 18px; border-radius:25px; text-decoration:none; font-weight:700; border:none; cursor:pointer; display:inline-block; }
+.btn-outline { border:2px solid #1a0f0a; color:#1a0f0a; padding:10px 18px; border-radius:25px; text-decoration:none; font-weight:700; }
+
+/* HERO */
+.hero { display:grid; grid-template-columns:1.1fr 1fr; gap:30px; padding:40px 20px; max-width:1100px; margin:auto; align-items:center; }
+.tag { color:#ff6b00; font-weight:800; letter-spacing:1px; font-size:12px; }
+.hero h1 { font-size:52px; line-height:1; margin:12px 0; }
+.hero h1 span { color:#ff6b00; font-style:italic; }
+.hero-sub { color:#555; font-size:17px; max-width:450px; }
+.hero-btns { display:flex; gap:12px; margin:20px 0; flex-wrap:wrap; }
+.hero-stats { display:flex; gap:25px; margin-top:20px; }
+.hero-stats div { display:flex; flex-direction:column; }
+.hero-stats b { font-size:18px; }
+.hero-stats span { color:#777; font-size:13px; }
+.hero-img { position:relative; }
+.hero-img img { width:100%; height:420px; object-fit:cover; border-radius:20px; }
+.float-card { position:absolute; bottom:15px; left:15px; background:#fff; padding:10px 14px; border-radius:12px; font-weight:700; box-shadow:0 10px 25px rgba(0,0,0,0.15); }
+
+/* SECTIONS */
+.section { max-width:1100px; margin:auto; padding:45px 20px; }
+.section h2 { font-size:32px; text-align:center; }
+.section-sub { text-align:center; color:#666; margin:8px 0 25px; }
+.dark { background:#1a0f0a; color:#fff; border-radius:20px; margin-top:20px; }
+
+/* FILTER */
+.filter { display:flex; gap:10px; justify-content:center; margin-bottom:20px; flex-wrap:wrap; }
+.filter button { padding:8px 18px; border-radius:20px; border:1px solid #ddd; background:#fff; cursor:pointer; font-weight:600; }
+.filter button.active { background:#ff6b00; color:#fff; border-color:#ff6b00; }
+
+/* CARDS */
+.grid { display:grid; grid-template-columns:1fr 1fr 1fr; gap:18px; }
+.card { background:#fff; border-radius:16px; overflow:hidden; box-shadow:0 5px 20px rgba(0,0,0,0.07); }
+.card img { width:100%; height:180px; object-fit:cover; }
+.card h3 { padding:12px 15px 0; font-size:18px; }
+.card p { padding:5px 15px; color:#666; font-size:14px; }
+.price { display:flex; justify-content:space-between; align-items:center; padding:12px 15px 15px; }
+.price b { font-size:18px; color:#ff6b00; }
+.price button { background:#1a0f0a; color:#fff; border:none; padding:8px 14px; border-radius:20px; cursor:pointer; }
+
+/* WHY */
+.why { display:grid; grid-template-columns:1fr 1fr 1fr; gap:15px; margin:20px 0; text-align:center; }
+.why div { background:#2a1a10; padding:20px; border-radius:14px; }
+.why b { font-size:18px; color:#ff8c42; }
+.why p { color:#ccc; font-size:14px; margin-top:5px; }
+.reviews { text-align:center; margin:10px 0; color:#ddd; }
+
+/* FORM */
+form { max-width:500px; margin:auto; display:flex; flex-direction:column; gap:12px; }
+form input, form select { padding:14px; border:1px solid #ddd; border-radius:10px; font-size:16px; width:100%; }
+.full { width:100%; text-align:center; font-size:16px; padding:14px; }
+
+/* FOOTER */
+footer { background:#1a0f0a; color:#fff; text-align:center; padding:30px 20px; margin-top:30px; }
+footer h3 { color:#ff6b00; letter-spacing:2px; }
+footer p { color:#bbb; margin:6px 0; }
+.small { font-size:12px; opacity:0.6; }
+
+/* MOBILE */
+@media (max-width:768px){
+  .nav-links { display:none; }
+  .hero { grid-template-columns:1fr; padding:25px 15px; }
+  .hero h1 { font-size:38px; }
+  .hero-img img { height:280px; }
+  .grid { grid-template-columns:1fr; }
+  .why { grid-template-columns:1fr; }
+}

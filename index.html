@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taste of Nairobi | Nyama Choma, Pilau & Fast Delivery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">TASTE<span>OF NAIROBI</span></div>
+  <div class="nav-links">
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#order">Order</a>
+  </div>
+  <a class="nav-btn" href="https://wa.me/254700000000">Order Now</a>
+</nav>
+
+<header class="hero">
+  <div class="hero-text">
+    <p class="tag">NAIROBI • KIMATHI STREET • DELIVERY IN 30 MINS</p>
+    <h1>Real Kenyan Flavour,<br><span>Delivered Hot.</span></h1>
+    <p class="hero-sub">Nyama choma, pilau, burgers & fresh juice — cooked fresh when you order, delivered to your door.</p>
+    <div class="hero-btns">
+      <a class="btn-green" href="https://wa.me/254700000000?text=Hi%20Taste!%20I%20want%20to%20order">Order on WhatsApp</a>
+      <a class="btn-outline" href="#menu">View Menu</a>
+    </div>
+    <div class="hero-stats">
+      <div><b>4.8★</b><span>500+ Reviews</span></div>
+      <div><b>30 Mins</b><span>Avg Delivery</span></div>
+      <div><b>Open</b><span>8am - 10pm</span></div>
+    </div>
+  </div>
+  <div class="hero-img">
+    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=800&q=80" alt="Nyama Choma">
+    <div class="float-card">🔥 Today: Pilau + Soda = Ksh 550</div>
+  </div>
+</header>
+
+<section id="menu" class="section">
+  <h2>Our Menu</h2>
+  <p class="section-sub">Tap Order — it opens WhatsApp with your order already typed.</p>
+  <div class="filter">
+    <button class="active" onclick="filterMenu('all', this)">All</button>
+    <button onclick="filterMenu('local', this)">Kenyan</button>
+    <button onclick="filterMenu('fast', this)">Fast Food</button>
+    <button onclick="filterMenu('drinks', this)">Drinks</button>
+  </div>
+  <div class="grid">
+    <div class="card" data-cat="local"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80"><h3>Nyama Choma Platter</h3><p>500g grilled goat + ugali + kachumbari</p><div class="price"><b>Ksh 800</b><button onclick="orderFood('Nyama Choma Platter - Ksh 800')">Order</button></div></div>
+    <div class="card" data-cat="local"><img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=600&q=80"><h3>Chicken Pilau</h3><p>Spiced pilau rice + chicken + salad</p><div class="price"><b>Ksh 500</b><button onclick="orderFood('Chicken Pilau - Ksh 500')">Order</button></div></div>
+    <div class="card" data-cat="fast"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80"><h3>Beef Burger + Fries</h3><p>Juicy beef, cheese, house sauce</p><div class="price"><b>Ksh 650</b><button onclick="orderFood('Beef Burger + Fries - Ksh 650')">Order</button></div></div>
+    <div class="card" data-cat="fast"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&q=80"><h3>Chicken Pizza</h3><p>Large 12-inch, extra cheese</p><div class="price"><b>Ksh 950</b><button onclick="orderFood('Chicken Pizza - Ksh 950')">Order</button></div></div>
+    <div class="card" data-cat="local"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600&q=80"><h3>Beef Fry + Rice</h3><p>Home-style beef fry, cabbage, rice</p><div class="price"><b>Ksh 450</b><button onclick="orderFood('Beef Fry + Rice - Ksh 450')">Order</button></div></div>
+    <div class="card" data-cat="drinks"><img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=600&q=80"><h3>Fresh Mango Juice</h3><p>Freshly blended, no sugar added</p><div class="price"><b>Ksh 250</b><button onclick="orderFood('Fresh Mango Juice - Ksh 250')">Order</button></div></div>
+  </div>
+</section>
+
+<section id="about" class="section dark">
+  <h2>Why People Love Us</h2>
+  <div class="why">
+    <div><b>⚡ Fast</b><p>30 min delivery in town</p></div>
+    <div><b>🔥 Fresh</b><p>Cooked when you order</p></div>
+    <div><b>💰 Fair</b><p>No hidden delivery fees</p></div>
+  </div>
+  <p class="reviews">⭐⭐⭐⭐⭐ "Ordered at 1pm, food arrived at 1:25pm still hot!" — <b>Mary, CBD</b></p>
+  <p class="reviews">⭐⭐⭐⭐⭐ "Best nyama choma I've had outside my shags." — <b>Kevin, Westlands</b></p>
+</section>
+
+<section id="order" class="section">
+  <h2>Place Your Order</h2>
+  <p class="section-sub">Fill this, it opens WhatsApp. We confirm in 2 mins.</p>
+  <form id="orderForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="text" id="location" placeholder="Delivery Location / Estate" required>
+    <select id="item">
+      <option>Nyama Choma Platter - Ksh 800</option>
+      <option>Chicken Pilau - Ksh 500</option>
+      <option>Beef Burger + Fries - Ksh 650</option>
+      <option>Chicken Pizza - Ksh 950</option>
+      <option>Beef Fry + Rice - Ksh 450</option>
+      <option>Fresh Mango Juice - Ksh 250</option>
+    </select>
+    <input type="number" id="qty" value="1" min="1" max="10">
+    <button type="submit" class="btn-green full">Send Order on WhatsApp →</button>
+  </form>
+</section>
+
+<footer>
+  <h3>TASTE OF NAIROBI</h3>
+  <p>Kimathi Street, Nairobi | Open Daily 8am - 10pm</p>
+  <p>📞 +254 756 182 585 | 🛵 Delivery: CBD, Westlands, Kiambu Rd</p>
+  <p class="small">© 2026 Taste of Nairobi Demo - Built by Jamleck</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
