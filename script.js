@@ -1,5 +1,5 @@
 // Change this to the restaurant's real WhatsApp number
-const WHATSAPP_NUMBER = "+254 756 182 585";
+const WHATSAPP_NUMBER = "+254797968959";
 
 function orderFood(itemName) {
   const message = `Hi Taste of Nairobi! I want to order: ${itemName}. My location is: `;
